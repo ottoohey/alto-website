@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-05-28T00:00:00Z",
+  "title": "Design System: almo",
+  "extensions": {
+    "colorMeta": {
+      "old-growth": {
+        "role": "primary",
+        "displayName": "Old Growth",
+        "canonical": "#1B3A28",
+        "tonalRamp": ["#0A1A12", "#1B3A28", "#2A5038", "#3A6848", "#4E8260", "#7DAE94", "#AACEBB", "#D6E8DF"]
+      },
+      "harvest-paper": {
+        "role": "neutral",
+        "displayName": "Harvest Paper",
+        "canonical": "#E8E4DA",
+        "tonalRamp": ["#1C1914", "#332E22", "#574F3E", "#7D745F", "#A49A82", "#BDB3A0", "#D5CDBB", "#E8E4DA"]
+      },
+      "soft-understory": {
+        "role": "neutral",
+        "displayName": "Soft Understory",
+        "canonical": "#C4D5BC",
+        "tonalRamp": ["#111F0E", "#243D1E", "#3A5C33", "#527A4A", "#739B6A", "#96BB8E", "#C4D5BC", "#E4EDE0"]
+      },
+      "pale-linen": {
+        "role": "neutral",
+        "displayName": "Pale Linen",
+        "canonical": "#F2EFE8",
+        "tonalRamp": ["#1F1C14", "#373324", "#574F3C", "#796F58", "#9B9076", "#C4BAA4", "#E4DDD0", "#F2EFE8"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Hero headlines only. One per page section, maximum." },
+      "headline": { "displayName": "Headline", "purpose": "Section headings. Every h2. One or two lines maximum." },
+      "title": { "displayName": "Title", "purpose": "Navigation branding and sub-section labels." },
+      "body": { "displayName": "Body", "purpose": "Paragraph copy. Capped at 70ch." },
+      "label": { "displayName": "Label", "purpose": "Nav links, service labels, captions, small UI text." }
+    },
+    "motion": [
+      { "name": "lift", "value": "translateY(-1px)", "purpose": "Primary hover treatment for interactive elements. Physical, not theatrical." },
+      { "name": "ease-standard", "value": "0.15s ease", "purpose": "Default duration and easing for state transitions." },
+      { "name": "logo-collapse", "value": "width 0.5s ease, opacity 0.5s ease", "purpose": "Nav logo animation between full and abbreviated name." }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "md", "value": "768px" },
+      { "name": "lg", "value": "1024px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The single CTA. Feels like pressing something real. Used for 'Book a workshop' and other primary actions.",
+      "html": "<button class=\"ds-btn-primary\">Book a workshop →</button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; gap: 8px; background: #1B3A28; color: #E8E4DA; padding: 12px 24px; font-size: 0.875rem; font-weight: 500; font-family: Inter, system-ui, sans-serif; border: none; border-radius: 6px; cursor: pointer; transition: transform 0.15s ease, opacity 0.15s ease; text-decoration: none; } .ds-btn-primary:hover { transform: translateY(-1px); opacity: 0.92; } .ds-btn-primary:active { transform: translateY(0); opacity: 0.85; } .ds-btn-primary:focus-visible { outline: 2px solid #1B3A28; outline-offset: 3px; }"
+    },
+    {
+      "name": "Service Strip",
+      "kind": "custom",
+      "refersTo": null,
+      "description": "Three-column capability list divided by tonal borders. Not a card grid — no backgrounds, no radius, no shadow.",
+      "html": "<div class=\"ds-service-strip\"><div class=\"ds-service-block\"><svg class=\"ds-service-icon\" width=\"36\" height=\"36\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M22 10v6M2 10l10-5 10 5-10 5-10-5z\"/><path d=\"M6 12v5c0 1.657 2.686 3 6 3s6-1.343 6-3v-5\"/></svg><span class=\"ds-service-label\">Teach</span><span class=\"ds-service-desc\">Proper AI training</span></div><div class=\"ds-service-block\"><svg class=\"ds-service-icon\" width=\"36\" height=\"36\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><ellipse cx=\"12\" cy=\"5\" rx=\"9\" ry=\"3\"/><path d=\"M21 12c0 1.657-4.03 3-9 3S3 13.657 3 12\"/><path d=\"M3 5v14c0 1.657 4.03 3 9 3s9-1.343 9-3V5\"/></svg><span class=\"ds-service-label\">Data</span><span class=\"ds-service-desc\">Portable knowledge</span></div><div class=\"ds-service-block ds-service-block--last\"><svg class=\"ds-service-icon\" width=\"36\" height=\"36\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><circle cx=\"12\" cy=\"12\" r=\"3\"/><path d=\"M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z\"/></svg><span class=\"ds-service-label\">Automate</span><span class=\"ds-service-desc\">Smart workflows</span></div></div>",
+      "css": ".ds-service-strip { display: grid; grid-template-columns: 1fr 1fr 1fr; } .ds-service-block { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 16px 32px; border-right: 1px solid rgba(27, 58, 40, 0.2); } .ds-service-block--last { border-right: none; } .ds-service-icon { color: rgba(27, 58, 40, 0.6); } .ds-service-label { font-family: Inter, system-ui, sans-serif; font-size: 0.875rem; font-weight: 600; letter-spacing: 0.025em; color: #1B3A28; } .ds-service-desc { font-family: Inter, system-ui, sans-serif; font-size: 0.75rem; color: rgba(27, 58, 40, 0.5); text-align: center; }"
+    },
+    {
+      "name": "Nav Logo",
+      "kind": "nav",
+      "refersTo": null,
+      "description": "Signature animated logo. 'a little more obvious.' collapses to 'almo.' on scroll past 60px via width + opacity transition.",
+      "html": "<span class=\"ds-nav-logo\"><span class=\"ds-nav-logo-full\">a little more obvious.</span><span class=\"ds-nav-logo-short\">almo.</span></span>",
+      "css": ".ds-nav-logo { font-family: 'Playfair Display', Georgia, serif; font-size: 1.25rem; position: relative; display: inline-block; overflow: hidden; white-space: nowrap; width: 220px; transition: width 0.5s ease; } .ds-nav-logo-full { display: inline-block; transition: opacity 0.5s ease; opacity: 1; } .ds-nav-logo-short { position: absolute; left: 0; top: 0; bottom: 0; display: flex; align-items: center; transition: opacity 0.5s ease; opacity: 0; } .ds-nav-logo[data-scrolled='true'] { width: 52px; } .ds-nav-logo[data-scrolled='true'] .ds-nav-logo-full { opacity: 0; } .ds-nav-logo[data-scrolled='true'] .ds-nav-logo-short { opacity: 1; }"
+    },
+    {
+      "name": "Nav Bar",
+      "kind": "nav",
+      "refersTo": null,
+      "description": "Sticky header. Merges into the Harvest Paper page — no border, no shadow. Links at 60% opacity at rest.",
+      "html": "<nav class=\"ds-nav\"><div class=\"ds-nav-inner\"><span class=\"ds-nav-logo-static\">a little more obvious.</span><div class=\"ds-nav-links\"><a href=\"#services\" class=\"ds-nav-link\">Services</a><a href=\"#about\" class=\"ds-nav-link\">About</a><a href=\"#contact\" class=\"ds-nav-link\">Contact</a></div></div></nav>",
+      "css": ".ds-nav { position: sticky; top: 0; z-index: 50; background: #E8E4DA; padding: 24px 24px 0; } .ds-nav-inner { max-width: 1024px; margin: 0 auto; display: flex; align-items: center; gap: 32px; padding: 12px 24px; } .ds-nav-logo-static { font-family: 'Playfair Display', Georgia, serif; font-size: 1.25rem; color: #1B3A28; } .ds-nav-links { display: flex; gap: 24px; } .ds-nav-link { font-family: Inter, system-ui, sans-serif; font-size: 0.875rem; color: rgba(27, 58, 40, 0.6); text-decoration: none; transition: color 0.15s ease; } .ds-nav-link:hover { color: #1B3A28; } .ds-nav-link:focus-visible { outline: 2px solid #1B3A28; outline-offset: 2px; border-radius: 2px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Honest Clearing",
+    "overview": "Open land, direct light, nothing concealed. The almo design system is built on the visual language of the natural world — earthy, warm, and material. It carries the same directness as the company's voice: no gradients performing depth that isn't there, no blur suggesting sophistication that hasn't been earned. The palette traces to things grown, not manufactured. The typography is authoritative without being formal.\n\nThe system deliberately refuses the three dominant failure modes of its category: the generic AI SaaS (dark backgrounds, neon or purple gradients, cold abstractions that alienate non-technical founders), the corporate consulting aesthetic (navy, formal imagery, enterprise-speak that makes SMB owners feel like a sales target), and the SaaS landing page cliché (hero metrics, gradient text, identical icon grids). Those conventions exist because they're safe. almo is not trying to be safe.\n\nDepth is expressed through tonal contrast — pale linen on harvest paper — never through shadows. Emphasis comes from typographic weight and scale, never from decorative color.",
+    "keyCharacteristics": [
+      "Earthy palette: four values, all found in nature",
+      "Flat by default: no shadows, no gradients, no glass",
+      "Serif-led hierarchy: Playfair Display carries all headlines",
+      "Direct copy: the design steps back so the text can step forward",
+      "Quiet tactility: interactive elements respond physically, not theatrically"
+    ],
+    "rules": [
+      { "name": "The Earthen Palette Rule", "body": "Every color traces to something grown. Before adding a new color, ask: does this exist in a forest clearing? If the answer is no, it doesn't belong here.", "section": "colors" },
+      { "name": "The No Pure Extremes Rule", "body": "There is no #000000 and no #FFFFFF. Every dark is tinted warm green; every light carries the same warmth. Pure extremes read as artificial against this palette.", "section": "colors" },
+      { "name": "The Serif Leads Rule", "body": "Playfair Display carries every heading. Inter never competes for hierarchy. The moment Inter appears at a large size competing with Playfair, the system breaks.", "section": "typography" },
+      { "name": "The No-Shadow Rule", "body": "No box-shadow on any surface at any state. If you need to signal elevation, change the background from Harvest Paper to Pale Linen. If you need to signal interaction, use transform: translateY(-1px). Never a shadow.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do use Old Growth (#1B3A28) for all primary text, interactive elements, and foreground intent. One dark color carries everything.",
+      "Do set body copy at 1rem / 1.625 leading, capped at 70ch.",
+      "Do use Playfair Display for every heading level. Inter never appears at headline scale.",
+      "Do express depth through background tints (Pale Linen on Harvest Paper), never through box-shadow.",
+      "Do let the copy lead. The design's job is to clear the stage so the text can earn the room.",
+      "Do respond to hover with translateY(-1px) — quiet, physical, not theatrical."
+    ],
+    "donts": [
+      "Don't use dark backgrounds with neon or purple gradients. That is the generic AI SaaS aesthetic this brand explicitly rejects.",
+      "Don't use navy, formal stock photography, or enterprise-style copy. Corporate consulting is an anti-reference, not a starting point.",
+      "Don't use hero metrics, gradient text, or identical 3-column icon grids with icon + heading + blurb. These are SaaS landing page clichés, prohibited by name.",
+      "Don't add box-shadow to any surface at any state. The No-Shadow Rule is absolute.",
+      "Don't use background-clip: text with a gradient. Gradient text is prohibited regardless of hue.",
+      "Don't add a colored border-left or border-right stripe greater than 1px as a decorative accent.",
+      "Don't use #000000 or #FFFFFF anywhere. Every dark and every light must carry the warm green-yellow tint.",
+      "Don't introduce a new color without the Earthen Palette test: does this exist in a forest clearing?"
+    ]
+  }
+}
